@@ -61,7 +61,7 @@ function Section() {
     <h1>2026  reminder Balance: 25,750 GMD</h1>
        
         <h1>Group A 2026 </h1>
-        <li>Ali Mamane Jagana (2026)  32.000GMD</li>
+        <li>Ali Mamane Jagana (2026)  36.000GMD</li>
         <li>Sulayman Janjume Jagana (2026) 500€ ✅ 42.000GMD</li>
         <li>Bacary Hatou Jagana (2026) ✅ 39.336,19GMD</li>
         <li>Papa Maleme Jagana (2026) 500$ ❌</li>
