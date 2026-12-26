@@ -61,15 +61,17 @@ function Section() {
     <h1>2026  reminder Balance: 25,750 GMD</h1>
        
         <h1>Group A 2026 </h1>
-        <li>Ali Mamane Jagana (2026) 500$ ❌</li>
+        <li>Ali Mamane Jagana (2026)  32.000GMD</li>
         <li>Sulayman Janjume Jagana (2026) 500€ ✅ 42.000GMD</li>
-        <li>Bacary Hatou Jagana (2026) 500€ ✅ 39.336,19GMD</li>
+        <li>Bacary Hatou Jagana (2026) ✅ 39.336,19GMD</li>
         <li>Papa Maleme Jagana (2026) 500$ ❌</li>
-        <li>Baseru Tabia Jagana (2026) 500€ ✅ 48.000GMD</li>
+        <li>Baseru Tabia Jagana (2026) ✅ 48.000GMD</li>
         <li>Malamin Essa Jagana (2026) 500€ ❌</li>
         <li>Malamin Ali Jagana (2026) 500$ ❌</li>
         <li>Lassa kinda Jagana (2026) 500€ ❌</li>
-        <li> <strong>reminding totally:107.086 GMD</strong></li>
+       
+
+        
         
         <h2> KAKO spending the reminder 1.600 gmd will be take from the 2026 amount </h2>
 
@@ -81,7 +83,9 @@ function Section() {
 
         <li> Rice: 24 (bags)  @ 1,800  Dallas each totall: 43.200 GMD  </li>
         <li>  Mate 30.300 GMD</li>
-        <h1>Remaining Balance:53.804 GMD</h1>
+         <li> spending 2026: Marageh hause 31.310 GMD</li>
+
+        <h1>Remaining Balance after spending: 32,676 GMD</h1>
 
 
       
