@@ -85,7 +85,7 @@ function Section() {
         <li>  Mate 30.300 GMD</li>
          <li> spending 2026: Marageh hause 31.310 GMD</li>
 
-        <h1>Remaining Balance after spending: 36,676 GMD</h1>
+        <h1>Remaining Balance after spending: 58.494 GMD</h1>
 
 
       
